@@ -1,4 +1,14 @@
-# Automação de extratos de boletos com Python
+# Boleto Statement Automation | Automação de Extratos de Boletos
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+
+**EN:** Python notebook for generating individual PNG statements from fictional boleto records, with partial masking and batch export.
+
+---
 
 Projeto de portfólio que transforma uma base CSV em extratos visuais individuais, com CPF/CNPJ e e-mail parcialmente mascarados.
 
