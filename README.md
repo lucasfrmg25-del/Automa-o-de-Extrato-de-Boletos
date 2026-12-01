@@ -1,11 +1,5 @@
 # Boleto Statement Automation | Automação de Extratos de Boletos
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
 **EN:** Python notebook for generating individual PNG statements from fictional boleto records, with partial masking and batch export.
 
 ---
@@ -64,7 +58,13 @@ O notebook começa com um exemplo para o cliente C001. Depois, repete o processa
 7. Gera um PNG por cliente, com cartões de resumo e tabela em preto, amarelo e branco.
 8. Reúne as imagens em um ZIP para download.
 
-## Ferramentas utilizadas
+## Tech Stack | Tecnologias e ferramentas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-11557C?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 | Ferramenta | Uso |
 | --- | --- |
